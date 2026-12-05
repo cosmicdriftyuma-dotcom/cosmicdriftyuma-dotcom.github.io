@@ -300,21 +300,28 @@
     const product = data[id];
     const selector = detail.querySelector('[data-configuration]');
     const add = detail.querySelector('[data-add]');
-    const image = detail.querySelector('[data-product-image] img');
+    const figure = detail.querySelector('[data-product-image]');
+    const image = figure?.querySelector('img');
+    const unavailable = detail.querySelector('[data-no-product-image]');
     const imageButtons = [...detail.querySelectorAll('[data-image]')];
     function updateConfiguration(index) {
       const option = product.options[index];
       if (!option) return;
       if (selector) selector.value = index;
       if (add) add.disabled = option.price === null;
+      if (unavailable) {
+        figure.hidden = !option.image;
+        unavailable.hidden = Boolean(option.image);
+        if (!option.image) say(unavailable.textContent);
+      }
       if (image && option.image) {
         image.src = option.image.src;
         image.alt = option.image.alt;
         image.width = option.image.width;
         image.height = option.image.height;
-        for (const button of imageButtons) {
-          button.setAttribute('aria-pressed', String(Number(button.dataset.image) === index));
-        }
+      }
+      for (const button of imageButtons) {
+        button.setAttribute('aria-pressed', String(Boolean(option.image) && Number(button.dataset.image) === index));
       }
     }
     selector?.addEventListener('change', () => updateConfiguration(Number(selector.value)));

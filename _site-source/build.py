@@ -227,9 +227,12 @@ def product(item):
             ) + '</div>'
         shared = ('<p class="muted">Some configurations share the same source rendering.</p>'
                   if item.get("sharedIllustration") else "")
+        is_partial_gallery = bool(thumbs) and len(thumbs) < len(item['options'])
+        missing = ('<p class="muted" data-no-product-image hidden>'
+                   'An original illustration for this configuration is unavailable.</p>' if is_partial_gallery else '')
         caption = h(item.get('illustrationCaption', 'Original concept illustration'))
         images = (f'<div class="gallery"><figure data-product-image>{picture(art, True)}'
-                  f'<figcaption>{caption}</figcaption></figure>{controls}{shared}</div>')
+                  f'<figcaption>{caption}</figcaption></figure>{missing}{controls}{shared}</div>')
     inquiries = f'''<div class="actions">
 {button('Register interest',email(f'Interest in {name}'))}
 {link('Manufacturing inquiries',email(f'Manufacturing partnership · {name}'),'button secondary')}

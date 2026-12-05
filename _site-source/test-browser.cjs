@@ -83,6 +83,16 @@ const live = process.env.LIVE_SITE_ORIGIN;
     await page.getByRole('button',{name:'Remove Cosmic Drift Play from comparison'}).click();
     assert.equal(await page.locator('#comparison').getByText('Cosmic Drift Play').count(),0);
 
+    await go('/products/cosmic-python/');
+    assert.match(await page.locator('[data-product-image] img').getAttribute('src'), /-electric\.webp$/);
+    await page.locator('[data-configuration]').selectOption('2');
+    assert(await page.locator('[data-product-image]').isHidden());
+    assert(await page.locator('[data-no-product-image]').isVisible());
+    await page.locator('[data-image="1"]').click();
+    assert(await page.locator('[data-product-image]').isVisible());
+    assert.match(await page.locator('[data-product-image] img').getAttribute('src'), /-gas\.webp$/);
+    assert.equal(await page.locator('[data-configuration]').inputValue(), '1');
+
     await go('/products/ecamera-pro/');
     await page.locator('[data-configuration]').selectOption('1');
     assert.match(await page.locator('[data-product-image] img').getAttribute('src'),/-52\.webp$/);
