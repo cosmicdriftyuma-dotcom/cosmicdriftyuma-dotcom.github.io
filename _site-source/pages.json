@@ -14,8 +14,18 @@
     "sections": [
       ["Our mission", ["Develop and test accessible inventions across creative tools, connected homes, computing, entertainment, robotics, mobility and everyday living."]],
       ["Our founders", ["Susan Gonzalez and Daniel Gonzalez share ownership and guide the portfolio’s development together."]],
-      ["Development roadmap", ["Document product requirements and gather customer feedback across the portfolio. Evaluate feasibility, safety, applicable compliance and partner costs before production decisions.", "Software prototypes are available to try. Physical products progress through requirements, mockups and prototype validation as resources allow."], ["Explore the prototypes", "/apps/"]],
+      ["Development roadmap", ["Document product requirements and gather customer feedback across the portfolio. Evaluate feasibility, safety, applicable compliance and partner costs before production decisions.", "Software prototypes are available to try. Physical products progress through requirements, mockups and prototype validation as resources allow."], ["See the development roadmap", "/roadmap/"]],
       ["Work with us", ["Cosmic Drift welcomes inquiries from engineering, manufacturing, suppliers, retailers and potential funding partners."], ["View partnership opportunities", "/partners/"]]
+    ]
+  },
+  "/roadmap/": {
+    "title": "Product development roadmap",
+    "intro": "Cosmic Drift plans to develop the portfolio in parallel. Each concept moves forward as customer feedback, engineering evidence and resources support the next step.",
+    "sections": [
+      ["Customer discovery", ["Gather feedback by product category and define the problems each concept would solve. Demonstrations, sketches and existing devices can help test the experience early."], ["Explore product concepts", "/catalog/"]],
+      ["Prototype validation", ["Test whether a concept meets customer needs and is feasible. Software prototypes and hardware mockups help evaluate usability, accessibility and design assumptions."], ["Try the software prototypes", "/apps/"]],
+      ["Manufacturing readiness", ["Work with qualified partners to evaluate safety, applicable compliance, supplier costs, warranty and support before making production decisions."], ["Explore partnerships", "/partners/"]],
+      ["Services and distribution", ["Evaluate optional services, licensing and distribution alongside hardware. Proposed retail targets and subscription prices inform planning while costs and availability are established."], ["Review proposed services", "/subscriptions/"]]
     ]
   },
   "/partners/": {

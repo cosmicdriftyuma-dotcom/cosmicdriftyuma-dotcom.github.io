@@ -186,20 +186,30 @@
     comparison.append(wrapper);
   }
 
-  function showCart() {
+  function updateCartTotals() {
     const counter = document.querySelector('#cart-count');
     const quantity = items.reduce((total, item) => total + item.quantity, 0);
     counter.textContent = quantity ? String(quantity) : '';
-    if (!cart) return;
+    const subtotal = cart?.querySelector('[data-cart-subtotal]');
+    if (subtotal) {
+      const total = items.reduce((sum, item) => sum + item.quantity * data[item.id].options[item.option].price, 0);
+      subtotal.textContent = `Estimated subtotal ${usd.format(total)}`;
+    }
+  }
+
+  function showCart() {
+    if (!cart) {
+      updateCartTotals();
+      return;
+    }
     cart.replaceChildren();
     if (!items.length) {
       cart.append(make('p', 'Your demo cart is empty.'));
+      updateCartTotals();
       return;
     }
-    let total = 0;
     for (const [index, item] of items.entries()) {
       const choice = data[item.id].options[item.option];
-      total += item.quantity * choice.price;
       const row = make('div');
       row.className = 'cart-row';
       const details = make('div');
@@ -220,10 +230,12 @@
       row.append(details, label, remove);
       cart.append(row);
     }
-    const subtotal = make('p', `Estimated subtotal ${usd.format(total)}`);
+    const subtotal = make('p');
+    subtotal.dataset.cartSubtotal = '';
     subtotal.className = 'price';
     subtotal.setAttribute('role', 'status');
     cart.append(subtotal);
+    updateCartTotals();
   }
 
   if (cart) {
@@ -238,8 +250,7 @@
       }
       items[index].quantity = value;
       save('cart', items);
-      showCart();
-      cart.querySelector(`[data-quantity="${index}"]`).focus();
+      updateCartTotals();
     });
     cart.addEventListener('click', (event) => {
       const index = event.target.dataset.remove;

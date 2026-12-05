@@ -9,8 +9,11 @@ SOURCE = Path(__file__).parent
 CATALOG = json.loads((SOURCE / 'catalog.json').read_text())
 PRODUCTS = {item['id']: item for item in CATALOG}
 EMAIL = 'cosmicdriftyuma@gmail.com'
+SITE_URL = 'https://cosmicdrift.me'
 NAV = [('Catalog', '/catalog/'), ('Apps', '/apps/'), ('Services', '/subscriptions/'),
        ('Affordability', '/payment-options/'), ('Company', '/about/')]
+UTILITY_ROUTES = {'/cart/', '/compare/', '/payment-options/dashboard/'}
+SITE_ROUTES = set()
 TIERS = {'Services': 'Proposed service', 'Bundles': 'Proposed bundle'}
 
 
@@ -59,6 +62,9 @@ def grid(*panels):
 
 
 def page(route, title, body, description=''):
+    SITE_ROUTES.add(route)
+    indexing = ('<meta name="robots" content="noindex">' if route in UTILITY_ROUTES
+                else f'<link rel="canonical" href="{SITE_URL}{route}">')
     mark = ('<span class="logomark" aria-hidden="true"></span>'
             '<span>COSMIC<span class="wordmark-accent"> DRIFT</span></span>')
     navigation = ''.join(
@@ -72,6 +78,7 @@ def page(route, title, body, description=''):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="{h(description or title + ' from Cosmic Drift in Yuma, Arizona.')}">
 <title>{h(title)} | Cosmic Drift</title>
+{indexing}
 <link rel="icon" href="/assets/brand-icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/cosmic-style.css">
 <script src="/assets/catalog-data.js" defer></script>
@@ -269,6 +276,18 @@ def other_pages():
              (grid(*sections) if sections else '') + widget_markup)
 
 
+def write_sitemap():
+    routes = sorted((SITE_ROUTES - UTILITY_ROUTES) | {'/ecamera/', '/smart-hub/'})
+    entries = ''.join(f'  <url><loc>{SITE_URL}{route}</loc></url>\n' for route in routes)
+    (ROOT / 'sitemap.xml').write_text(
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+        f'{entries}</urlset>\n',
+        encoding='utf-8',
+    )
+    (ROOT / 'robots.txt').write_text(f'User-agent: *\nSitemap: {SITE_URL}/sitemap.xml\n', encoding='utf-8')
+
+
 if __name__ == '__main__':
     home()
     catalog()
@@ -276,6 +295,7 @@ if __name__ == '__main__':
         product(item)
     subscriptions()
     other_pages()
+    write_sitemap()
     public = {r['id']: {k: v for k,v in r.items() if k not in ('includes', 'note', 'sharedIllustration', 'related')} for r in CATALOG}
     (ROOT / 'assets/catalog-data.js').write_text(
         'window.cosmicCatalog = ' + json.dumps(public, ensure_ascii=False, separators=(',', ':')) + ';\n'

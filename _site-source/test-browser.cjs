@@ -37,6 +37,16 @@ const live = process.env.LIVE_SITE_ORIGIN;
         assert.equal(await page.locator('.price-list li').count(),product.options.length,route);
       }
     }
+    const sitemap = await page.request.get(origin + '/sitemap.xml');
+    assert(sitemap.ok());
+    const entries = [...(await sitemap.text()).matchAll(/<loc>https:\/\/cosmicdrift\.me([^<]+)<\/loc>/g)]
+      .map((match) => match[1]).sort();
+    const utilities = ['/cart/', '/compare/', '/payment-options/dashboard/'];
+    assert.deepEqual(entries, [...routes.filter((route) => !utilities.includes(route)), '/ecamera/', '/smart-hub/'].sort());
+    for (const route of utilities) {
+      await go(route);
+      assert.equal(await page.locator('meta[name="robots"]').getAttribute('content'), 'noindex');
+    }
     for (const link of links) {
       const [path, fragment] = link.split('#');
       assert(routes.includes(path)||['/ecamera/','/smart-hub/'].includes(path),link);
@@ -82,6 +92,11 @@ const live = process.env.LIVE_SITE_ORIGIN;
     await page.locator('[data-quantity]').fill('2');
     await page.locator('[data-quantity]').press('Tab');
     assert.equal(await page.getByText('Estimated subtotal $998.00').count(),1);
+    assert(await page.locator('[data-remove]').evaluate((button) => button === document.activeElement));
+    await page.locator('[data-quantity]').fill('100');
+    await page.locator('[data-quantity]').press('Tab');
+    assert.equal(await page.locator('[data-quantity]').inputValue(),'2');
+    await page.locator('[data-quantity]').fill('3');
     await page.locator('[data-remove]').click();
     assert.equal(await page.getByText('Your demo cart is empty.').count(),1);
 
