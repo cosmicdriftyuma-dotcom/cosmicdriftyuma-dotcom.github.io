@@ -223,12 +223,13 @@ def product(item):
         if len(thumbs) > 1:
             controls = '<div class="gallery-controls" aria-label="Illustration views">' + ''.join(
                 f'<button type="button" data-image="{i}" aria-pressed="{str(i==0).lower()}">{h(o["label"])}</button>'
-                for i, o in enumerate(thumbs)
+                for i, o in enumerate(item['options']) if 'image' in o
             ) + '</div>'
         shared = ('<p class="muted">Some configurations share the same source rendering.</p>'
                   if item.get("sharedIllustration") else "")
+        caption = h(item.get('illustrationCaption', 'Original concept illustration'))
         images = (f'<div class="gallery"><figure data-product-image>{picture(art, True)}'
-                  f'<figcaption>Original concept illustration</figcaption></figure>{controls}{shared}</div>')
+                  f'<figcaption>{caption}</figcaption></figure>{controls}{shared}</div>')
     inquiries = f'''<div class="actions">
 {button('Register interest',email(f'Interest in {name}'))}
 {link('Manufacturing inquiries',email(f'Manufacturing partnership · {name}'),'button secondary')}

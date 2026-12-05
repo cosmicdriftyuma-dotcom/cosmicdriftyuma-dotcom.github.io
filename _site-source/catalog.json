@@ -1803,17 +1803,30 @@
     "options": [
       {
         "label": "Electric and solar-assisted concept",
-        "price": null
+        "price": null,
+        "image": {
+          "src": "/assets/concepts/cosmic-python-electric.webp",
+          "width": 1080,
+          "height": 810,
+          "alt": "Snake-styled electric Cosmic Python with two spoked wheels and a covered battery area"
+        }
       },
       {
         "label": "Gas motorcycle concept",
-        "price": null
+        "price": null,
+        "image": {
+          "src": "/assets/concepts/cosmic-python-gas.webp",
+          "width": 1080,
+          "height": 810,
+          "alt": "Cosmic Python gas variant with two spoked wheels and visible engine shapes"
+        }
       },
       {
         "label": "Optional egg-shaped sidecar",
         "price": null
       }
-    ]
+    ],
+    "illustrationCaption": "Concept illustration rendered from the original 3D model. Finish shown for illustration."
   },
   {
     "id": "thunder-eagle-desert-edition",
@@ -1827,7 +1840,14 @@
         "label": "Desert Edition",
         "price": null
       }
-    ]
+    ],
+    "image": {
+      "src": "/assets/concepts/thunder-eagle-desert-edition-studio.webp",
+      "width": 1080,
+      "height": 810,
+      "alt": "Four-wheel Thunder Eagle concept with a pointed front, an open-sided cabin and rear cargo bed"
+    },
+    "illustrationCaption": "Concept illustration rendered from the original 3D model. Finish shown for illustration."
   },
   {
     "id": "atomic-wheelbarrow",
@@ -1841,7 +1861,14 @@
         "label": "Assisted tipping concept",
         "price": null
       }
-    ]
+    ],
+    "image": {
+      "src": "/assets/concepts/atomic-wheelbarrow-studio.webp",
+      "width": 1080,
+      "height": 810,
+      "alt": "Single-wheel Atomic Wheelbarrow with a deep angular tub and two handles"
+    },
+    "illustrationCaption": "Concept illustration rendered from the original 3D model. Finish shown for illustration."
   },
   {
     "id": "collapsible-shower-capsule",
@@ -1855,7 +1882,14 @@
         "label": "Collapsible enclosure",
         "price": null
       }
-    ]
+    ],
+    "image": {
+      "src": "/assets/concepts/collapsible-shower-capsule-studio.webp",
+      "width": 1080,
+      "height": 810,
+      "alt": "Cylindrical shower enclosure with segmented outer supports, an open doorway and a raised floor"
+    },
+    "illustrationCaption": "Concept illustration rendered from the original 3D model. Finish shown for illustration."
   },
   {
     "id": "power-gloves-virtual-glasses",
@@ -1869,7 +1903,14 @@
         "label": "Gloves and glasses",
         "price": null
       }
-    ]
+    ],
+    "image": {
+      "src": "/assets/concepts/power-gloves-virtual-glasses-studio.webp",
+      "width": 1440,
+      "height": 540,
+      "alt": "Two Power Gloves with wrist modules next to the oval-framed Virtual Glasses"
+    },
+    "illustrationCaption": "Concept illustration rendered from the original 3D model. Finish shown for illustration."
   },
   {
     "id": "danger-detector-robot",
@@ -1883,7 +1924,14 @@
         "label": "Mobile sensing concept",
         "price": null
       }
-    ]
+    ],
+    "image": {
+      "src": "/assets/concepts/danger-detector-robot-studio.webp",
+      "width": 1080,
+      "height": 810,
+      "alt": "Rounded Danger Detector Robot with side wheels and an upper sensor housing"
+    },
+    "illustrationCaption": "Concept illustration rendered from the original 3D model. Finish shown for illustration."
   },
   {
     "id": "play-home-family-bundle",
