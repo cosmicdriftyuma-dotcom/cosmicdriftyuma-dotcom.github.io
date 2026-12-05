@@ -1,0 +1,2189 @@
+[
+  {
+    "id": "ecamera-pro",
+    "name": "eCamera Pro",
+    "category": "Photography",
+    "summary": "Advanced creator camera",
+    "description": "Full creator camera with manual capture, moon preview, live filters, photo restoration, video repair and prompt backgrounds. AUTO detects a person and immediately takes three shots for touchscreen selection. Studio also extracts audio, makes promos and prepares listings.",
+    "options": [
+      {
+        "label": "3-inch",
+        "price": 399,
+        "image": {
+          "src": "/assets/concepts/ecamera-pro-51.webp",
+          "width": 1161,
+          "height": 453,
+          "alt": "Black eCamera Pro with a circular lens and a purple editing display · 3-inch"
+        },
+        "page": 51
+      },
+      {
+        "label": "4-inch flip-out",
+        "price": 499,
+        "image": {
+          "src": "/assets/concepts/ecamera-pro-52.webp",
+          "width": 1161,
+          "height": 453,
+          "alt": "Black eCamera Pro with a circular lens and a purple editing display · 4-inch flip-out"
+        },
+        "page": 52
+      }
+    ],
+    "related": [
+      "removable-camera-pod",
+      "ememory",
+      "photo-sticker-printer"
+    ],
+    "sharedIllustration": true
+  },
+  {
+    "id": "ecamera-pocket",
+    "name": "eCamera Pocket",
+    "category": "Photography",
+    "summary": "Compact creator camera",
+    "description": "Pocket creator camera with a flip display for shooting yourself. Preview a vertical crop before saving a video.",
+    "options": [
+      {
+        "label": "2-inch",
+        "price": 179,
+        "image": {
+          "src": "/assets/concepts/ecamera-pocket-53.webp",
+          "width": 1161,
+          "height": 455,
+          "alt": "Compact black eCamera Pocket with a flip-out screen · 2-inch"
+        },
+        "page": 53
+      },
+      {
+        "label": "3-inch",
+        "price": 229,
+        "image": {
+          "src": "/assets/concepts/ecamera-pocket-54.webp",
+          "width": 1161,
+          "height": 455,
+          "alt": "Compact black eCamera Pocket with a flip-out screen · 3-inch"
+        },
+        "page": 54
+      }
+    ],
+    "related": [
+      "ememory",
+      "overhead-studio-camera"
+    ],
+    "sharedIllustration": true
+  },
+  {
+    "id": "removable-camera-pod",
+    "name": "Removable Camera Pod",
+    "category": "Photography",
+    "summary": "Portable secondary camera",
+    "description": "Removable wide-angle module for a second filming view. Move it to a security mount and review person-triggered clips on the Hub or dock.",
+    "options": [
+      {
+        "label": "Pod",
+        "price": 59,
+        "image": {
+          "src": "/assets/concepts/removable-camera-pod-55.webp",
+          "width": 1161,
+          "height": 563,
+          "alt": "Removable Camera Pod concept rendering · Pod"
+        },
+        "page": 55
+      },
+      {
+        "label": "Stand and door mount kit",
+        "price": 79,
+        "image": {
+          "src": "/assets/concepts/removable-camera-pod-56.webp",
+          "width": 1161,
+          "height": 563,
+          "alt": "Removable Camera Pod concept rendering · Stand and door mount kit"
+        },
+        "page": 56
+      }
+    ],
+    "related": [
+      "ecamera-pro",
+      "security-dock",
+      "home-hub"
+    ],
+    "sharedIllustration": true
+  },
+  {
+    "id": "overhead-studio-camera",
+    "name": "Overhead Studio Camera",
+    "category": "Photography",
+    "summary": "Camera for artwork and demonstrations",
+    "description": "Overhead mount for books, artwork and product demos. Save framing and lighting preferences for repeat shoots.",
+    "options": [
+      {
+        "label": "Short arm",
+        "price": 99,
+        "image": {
+          "src": "/assets/concepts/overhead-studio-camera-57.webp",
+          "width": 1161,
+          "height": 449,
+          "alt": "Overhead Studio Camera concept rendering · Short arm"
+        },
+        "page": 57
+      },
+      {
+        "label": "Long arm",
+        "price": 139,
+        "image": {
+          "src": "/assets/concepts/overhead-studio-camera-58.webp",
+          "width": 1161,
+          "height": 449,
+          "alt": "Overhead Studio Camera concept rendering · Long arm"
+        },
+        "page": 58
+      }
+    ],
+    "sharedIllustration": true
+  },
+  {
+    "id": "moon-wildlife-camera",
+    "name": "Moon & Wildlife Camera",
+    "category": "Photography",
+    "summary": "Long-distance photography",
+    "description": "Optical zoom camera for distant subjects. Use a wide preview to find wildlife or the moon when the zoom view loses it.",
+    "options": [
+      {
+        "label": "Compact",
+        "price": 349,
+        "image": {
+          "src": "/assets/concepts/moon-wildlife-camera-59.webp",
+          "width": 1161,
+          "height": 450,
+          "alt": "Moon & Wildlife Camera concept rendering · Compact"
+        },
+        "page": 59
+      },
+      {
+        "label": "Extended zoom",
+        "price": 499,
+        "image": {
+          "src": "/assets/concepts/moon-wildlife-camera-60.webp",
+          "width": 1161,
+          "height": 450,
+          "alt": "Moon & Wildlife Camera concept rendering · Extended zoom"
+        },
+        "page": 60
+      }
+    ],
+    "sharedIllustration": true
+  },
+  {
+    "id": "ememory",
+    "name": "eMemory",
+    "category": "Photography",
+    "summary": "Portable project and media storage",
+    "description": "Portable storage for originals, audio, editable project settings and finished exports. Resume a project on a compatible device.",
+    "options": [
+      {
+        "label": "256 GB",
+        "price": 59,
+        "image": {
+          "src": "/assets/concepts/ememory-61.webp",
+          "width": 1161,
+          "height": 560,
+          "alt": "eMemory concept rendering · 256 GB"
+        },
+        "page": 61
+      },
+      {
+        "label": "512 GB",
+        "price": 79,
+        "image": {
+          "src": "/assets/concepts/ememory-62.webp",
+          "width": 1161,
+          "height": 560,
+          "alt": "eMemory concept rendering · 512 GB"
+        },
+        "page": 62
+      },
+      {
+        "label": "1 TB",
+        "price": 109,
+        "image": {
+          "src": "/assets/concepts/ememory-63.webp",
+          "width": 1161,
+          "height": 560,
+          "alt": "eMemory concept rendering · 1 TB"
+        },
+        "page": 63
+      }
+    ],
+    "related": [
+      "ememory-home",
+      "ememory-cloud",
+      "ecamera-pro"
+    ],
+    "sharedIllustration": true
+  },
+  {
+    "id": "ememory-home",
+    "name": "eMemory Home",
+    "category": "Photography",
+    "summary": "Home backup station",
+    "description": "Tabletop backup station for selected eMemory files and projects. Shows backup status and supports restoring a previous copy.",
+    "options": [
+      {
+        "label": "1 TB",
+        "price": 129,
+        "image": {
+          "src": "/assets/concepts/ememory-home-64.webp",
+          "width": 908,
+          "height": 597,
+          "alt": "eMemory Home concept rendering · 1 TB"
+        },
+        "page": 64
+      },
+      {
+        "label": "2 TB",
+        "price": 179,
+        "image": {
+          "src": "/assets/concepts/ememory-home-65.webp",
+          "width": 908,
+          "height": 597,
+          "alt": "eMemory Home concept rendering · 2 TB"
+        },
+        "page": 65
+      }
+    ],
+    "related": [
+      "ememory",
+      "ememory-cloud"
+    ],
+    "sharedIllustration": true
+  },
+  {
+    "id": "photo-sticker-printer",
+    "name": "Photo & Sticker Printer",
+    "category": "Photography",
+    "summary": "Photo and label printing",
+    "description": "Compact printer for photos, labels and packaging stickers. Select a shot on eCamera and send it to print.",
+    "options": [
+      {
+        "label": "2 x 3-inch",
+        "price": 79,
+        "image": {
+          "src": "/assets/concepts/photo-sticker-printer-66.webp",
+          "width": 908,
+          "height": 597,
+          "alt": "Photo & Sticker Printer concept rendering · 2 x 3-inch"
+        },
+        "page": 66
+      },
+      {
+        "label": "4 x 6-inch",
+        "price": 119,
+        "image": {
+          "src": "/assets/concepts/photo-sticker-printer-67.webp",
+          "width": 908,
+          "height": 597,
+          "alt": "Photo & Sticker Printer concept rendering · 4 x 6-inch"
+        },
+        "page": 67
+      }
+    ],
+    "related": [
+      "ecamera-pro",
+      "ecamera-pocket"
+    ],
+    "sharedIllustration": true
+  },
+  {
+    "id": "home-hub-mini",
+    "name": "Home Hub Mini",
+    "category": "Smart Home",
+    "summary": "8-inch home control display",
+    "description": "Countertop touchscreen for a readable camera grid, front-door conversation and home controls. Supports Large View and spoken alerts.",
+    "options": [
+      {
+        "label": "8-inch touchscreen",
+        "price": 129,
+        "image": {
+          "src": "/assets/concepts/home-hub-mini-68.webp",
+          "width": 908,
+          "height": 597,
+          "alt": "Countertop Home Hub Mini with a multi-camera view on its angled touchscreen · 8-inch touchscreen"
+        },
+        "page": 68
+      }
+    ],
+    "related": [
+      "doorbell-camera",
+      "leak-sensor",
+      "home-hub-plus"
+    ]
+  },
+  {
+    "id": "home-hub",
+    "name": "Home Hub",
+    "category": "Smart Home",
+    "summary": "10-inch home control display",
+    "description": "Larger countertop touchscreen with an adjustable camera grid, enlarged controls and one-tap camera views.",
+    "options": [
+      {
+        "label": "10-inch touchscreen",
+        "price": 169,
+        "image": {
+          "src": "/assets/concepts/home-hub-69.webp",
+          "width": 908,
+          "height": 597,
+          "alt": "Home Hub touchscreen with a multi-camera view in a dark countertop enclosure · 10-inch touchscreen"
+        },
+        "page": 69
+      }
+    ],
+    "related": [
+      "doorbell-camera",
+      "smart-button",
+      "home-hub-max"
+    ]
+  },
+  {
+    "id": "home-hub-plus",
+    "name": "Home Hub Plus",
+    "category": "Smart Home",
+    "summary": "13-inch home control display",
+    "description": "Large touchscreen for viewing multiple feeds and making one feed dominant. Includes spoken alerts and a high-contrast mode.",
+    "options": [
+      {
+        "label": "13-inch touchscreen",
+        "price": 229,
+        "image": {
+          "src": "/assets/concepts/home-hub-plus-70.webp",
+          "width": 908,
+          "height": 597,
+          "alt": "Home Hub Plus showing several camera views on a wide touchscreen · 13-inch touchscreen"
+        },
+        "page": 70
+      }
+    ],
+    "related": [
+      "doorbell-camera",
+      "touch-remote",
+      "home-hub-max"
+    ]
+  },
+  {
+    "id": "home-hub-max",
+    "name": "Home Hub Max",
+    "category": "Smart Home",
+    "summary": "16-inch home control display",
+    "description": "Wall or stand touchscreen. Design target of up to nine simultaneous feeds, with a simpler large-view layout available.",
+    "options": [
+      {
+        "label": "16-inch touchscreen",
+        "price": 279,
+        "image": {
+          "src": "/assets/concepts/home-hub-max-71.webp",
+          "width": 908,
+          "height": 597,
+          "alt": "Wide Home Hub Max display showing a multi-camera grid · 16-inch touchscreen"
+        },
+        "page": 71
+      }
+    ],
+    "related": [
+      "doorbell-camera",
+      "indoor-camera",
+      "home-hub-plus"
+    ]
+  },
+  {
+    "id": "doorbell-camera",
+    "name": "Doorbell Camera",
+    "category": "Security",
+    "summary": "Connected visitor camera",
+    "description": "See and talk to a visitor. The dual-view model adds a separate package area. Supports a recorded delivery message.",
+    "options": [
+      {
+        "label": "Wired",
+        "price": 49,
+        "image": {
+          "src": "/assets/concepts/doorbell-camera-72.webp",
+          "width": 912,
+          "height": 597,
+          "alt": "Doorbell Camera concept rendering · Wired"
+        },
+        "page": 72
+      },
+      {
+        "label": "Battery",
+        "price": 69,
+        "image": {
+          "src": "/assets/concepts/doorbell-camera-73.webp",
+          "width": 912,
+          "height": 597,
+          "alt": "Doorbell Camera concept rendering · Battery"
+        },
+        "page": 73
+      },
+      {
+        "label": "Dual view",
+        "price": 89,
+        "image": {
+          "src": "/assets/concepts/doorbell-camera-74.webp",
+          "width": 912,
+          "height": 597,
+          "alt": "Doorbell Camera concept rendering · Dual view"
+        },
+        "page": 74
+      }
+    ],
+    "related": [
+      "doorbell-chime",
+      "home-hub-mini",
+      "touch-remote"
+    ],
+    "sharedIllustration": true
+  },
+  {
+    "id": "doorbell-chime",
+    "name": "Doorbell Chime",
+    "category": "Security",
+    "summary": "Indoor doorbell companion",
+    "description": "Indoor audible doorbell companion that can distinguish entrances by sound. Use it independently of the Hub where supported.",
+    "options": [
+      {
+        "label": "Single",
+        "price": 19,
+        "image": {
+          "src": "/assets/concepts/doorbell-chime-75.webp",
+          "width": 908,
+          "height": 597,
+          "alt": "Doorbell Chime concept rendering · Single"
+        },
+        "page": 75
+      },
+      {
+        "label": "Two-room kit",
+        "price": 29,
+        "image": {
+          "src": "/assets/concepts/doorbell-chime-76.webp",
+          "width": 908,
+          "height": 597,
+          "alt": "Doorbell Chime concept rendering · Two-room kit"
+        },
+        "page": 76
+      }
+    ],
+    "sharedIllustration": true
+  },
+  {
+    "id": "indoor-camera",
+    "name": "Indoor Camera",
+    "category": "Security",
+    "summary": "Indoor monitoring camera",
+    "description": "Indoor live view and motion event clips. Choose a fixed view or a motorized model for a broader field.",
+    "options": [
+      {
+        "label": "Fixed",
+        "price": 29,
+        "image": {
+          "src": "/assets/concepts/indoor-camera-77.webp",
+          "width": 1161,
+          "height": 463,
+          "alt": "Indoor Camera concept rendering · Fixed"
+        },
+        "page": 77
+      },
+      {
+        "label": "Pan-and-tilt",
+        "price": 49,
+        "image": {
+          "src": "/assets/concepts/indoor-camera-78.webp",
+          "width": 1161,
+          "height": 463,
+          "alt": "Indoor Camera concept rendering · Pan-and-tilt"
+        },
+        "page": 78
+      }
+    ],
+    "sharedIllustration": true
+  },
+  {
+    "id": "pet-camera",
+    "name": "Pet Camera",
+    "category": "Security",
+    "summary": "Pet monitoring camera",
+    "description": "Camera for pet areas with event review and an option to send a chosen clip to Studio.",
+    "options": [
+      {
+        "label": "Compact",
+        "price": 49,
+        "image": {
+          "src": "/assets/concepts/pet-camera-79.webp",
+          "width": 1161,
+          "height": 485,
+          "alt": "Pet Camera concept rendering · Compact"
+        },
+        "page": 79
+      },
+      {
+        "label": "Pan-and-tilt",
+        "price": 69,
+        "image": {
+          "src": "/assets/concepts/pet-camera-80.webp",
+          "width": 1161,
+          "height": 485,
+          "alt": "Pet Camera concept rendering · Pan-and-tilt"
+        },
+        "page": 80
+      }
+    ],
+    "sharedIllustration": true
+  },
+  {
+    "id": "outdoor-driveway-camera",
+    "name": "Outdoor / Driveway Camera",
+    "category": "Security",
+    "summary": "Outdoor monitoring",
+    "description": "Weather-ready driveway or yard camera concept with selectable alert zones. Dual-view version can cover two directions.",
+    "options": [
+      {
+        "label": "Wide view",
+        "price": 59,
+        "image": {
+          "src": "/assets/concepts/outdoor-driveway-camera-81.webp",
+          "width": 1161,
+          "height": 467,
+          "alt": "Outdoor / Driveway Camera concept rendering · Wide view"
+        },
+        "page": 81
+      },
+      {
+        "label": "Dual view",
+        "price": 89,
+        "image": {
+          "src": "/assets/concepts/outdoor-driveway-camera-82.webp",
+          "width": 1161,
+          "height": 467,
+          "alt": "Outdoor / Driveway Camera concept rendering · Dual view"
+        },
+        "page": 82
+      }
+    ],
+    "sharedIllustration": true
+  },
+  {
+    "id": "floodlight-camera",
+    "name": "Floodlight Camera",
+    "category": "Security",
+    "summary": "Outdoor camera and lighting",
+    "description": "Outdoor camera and lights with independently configured path-light and alert zones.",
+    "options": [
+      {
+        "label": "Compact",
+        "price": 89,
+        "image": {
+          "src": "/assets/concepts/floodlight-camera-83.webp",
+          "width": 912,
+          "height": 597,
+          "alt": "Floodlight Camera concept rendering · Compact"
+        },
+        "page": 83
+      },
+      {
+        "label": "Adjustable lights",
+        "price": 129,
+        "image": {
+          "src": "/assets/concepts/floodlight-camera-84.webp",
+          "width": 912,
+          "height": 597,
+          "alt": "Floodlight Camera concept rendering · Adjustable lights"
+        },
+        "page": 84
+      }
+    ],
+    "sharedIllustration": true
+  },
+  {
+    "id": "window-camera",
+    "name": "Window Camera",
+    "category": "Security",
+    "summary": "Window-facing monitoring",
+    "description": "Indoor window-facing camera using a glare shield to reduce reflections from room lights.",
+    "options": [
+      {
+        "label": "Compact",
+        "price": 39,
+        "image": {
+          "src": "/assets/concepts/window-camera-85.webp",
+          "width": 908,
+          "height": 597,
+          "alt": "Window Camera concept rendering · Compact"
+        },
+        "page": 85
+      },
+      {
+        "label": "Wider view",
+        "price": 59,
+        "image": {
+          "src": "/assets/concepts/window-camera-86.webp",
+          "width": 908,
+          "height": 597,
+          "alt": "Window Camera concept rendering · Wider view"
+        },
+        "page": 86
+      }
+    ],
+    "sharedIllustration": true
+  },
+  {
+    "id": "smart-doorknob",
+    "name": "Smart Doorknob",
+    "category": "Security",
+    "summary": "Connected door access",
+    "description": "Scheduled guest codes and an optional physical key. Round and lever versions fit different preferences and doors.",
+    "options": [
+      {
+        "label": "Round",
+        "price": 59,
+        "image": {
+          "src": "/assets/concepts/smart-doorknob-87.webp",
+          "width": 912,
+          "height": 597,
+          "alt": "Smart Doorknob concept rendering · Round"
+        },
+        "page": 87
+      },
+      {
+        "label": "Lever",
+        "price": 69,
+        "image": {
+          "src": "/assets/concepts/smart-doorknob-88.webp",
+          "width": 912,
+          "height": 597,
+          "alt": "Smart Doorknob concept rendering · Lever"
+        },
+        "page": 88
+      }
+    ],
+    "sharedIllustration": true
+  },
+  {
+    "id": "smart-deadbolt",
+    "name": "Smart Deadbolt",
+    "category": "Security",
+    "summary": "Connected locking system",
+    "description": "Lock status and fully extended bolt reporting. Pair with a door sensor to distinguish open, closed and secured.",
+    "options": [
+      {
+        "label": "Retrofit",
+        "price": 79,
+        "image": {
+          "src": "/assets/concepts/smart-deadbolt-89.webp",
+          "width": 982,
+          "height": 597,
+          "alt": "Smart Deadbolt concept rendering · Retrofit"
+        },
+        "page": 89
+      },
+      {
+        "label": "Keypad replacement",
+        "price": 99,
+        "image": {
+          "src": "/assets/concepts/smart-deadbolt-90.webp",
+          "width": 982,
+          "height": 597,
+          "alt": "Smart Deadbolt concept rendering · Keypad replacement"
+        },
+        "page": 90
+      }
+    ],
+    "sharedIllustration": true
+  },
+  {
+    "id": "gate-sensor-smart-latch",
+    "name": "Gate Sensor & Smart Latch",
+    "category": "Security",
+    "summary": "Gate monitoring",
+    "description": "Door or gate status sensor and an optional latch assembly. Can trigger a visible alert before pets go outside.",
+    "options": [
+      {
+        "label": "Sensor",
+        "price": 29,
+        "image": {
+          "src": "/assets/concepts/gate-sensor-smart-latch-91.webp",
+          "width": 982,
+          "height": 597,
+          "alt": "Gate Sensor & Smart Latch concept rendering · Sensor"
+        },
+        "page": 91
+      },
+      {
+        "label": "Latch kit",
+        "price": 59,
+        "image": {
+          "src": "/assets/concepts/gate-sensor-smart-latch-92.webp",
+          "width": 908,
+          "height": 597,
+          "alt": "Gate Sensor & Smart Latch concept rendering · Latch kit"
+        },
+        "page": 92
+      }
+    ]
+  },
+  {
+    "id": "security-dock",
+    "name": "Security Dock",
+    "category": "Security",
+    "summary": "Camera docking station",
+    "description": "Touchscreen dock concept for the removable pod. Provides live view, review, privacy controls and charging.",
+    "options": [
+      {
+        "label": "Touchscreen dock + Camera Pod",
+        "price": 119,
+        "image": {
+          "src": "/assets/concepts/security-dock-93.webp",
+          "width": 470,
+          "height": 597,
+          "alt": "Security Dock concept rendering · Touchscreen dock + Camera Pod"
+        },
+        "page": 93
+      }
+    ],
+    "related": [
+      "removable-camera-pod",
+      "home-hub"
+    ]
+  },
+  {
+    "id": "thermostat",
+    "name": "Thermostat",
+    "category": "Energy & Climate",
+    "summary": "Connected temperature control",
+    "description": "Temperature schedules and selected room-sensor input. Larger model adds a touchscreen and room sensor.",
+    "options": [
+      {
+        "label": "Compact",
+        "price": 79,
+        "image": {
+          "src": "/assets/concepts/thermostat-94.webp",
+          "width": 982,
+          "height": 597,
+          "alt": "Thermostat concept rendering · Compact"
+        },
+        "page": 94
+      },
+      {
+        "label": "Touchscreen + sensor",
+        "price": 119,
+        "image": {
+          "src": "/assets/concepts/thermostat-95.webp",
+          "width": 982,
+          "height": 597,
+          "alt": "Thermostat concept rendering · Touchscreen + sensor"
+        },
+        "page": 95
+      }
+    ],
+    "related": [
+      "room-sensor",
+      "room-ac"
+    ],
+    "sharedIllustration": true
+  },
+  {
+    "id": "room-ac",
+    "name": "Room AC",
+    "category": "Energy & Climate",
+    "summary": "Room cooling system",
+    "description": "Window cooling unit with worktable or bedtime profiles and a brief Quiet Take fan mode as a design goal.",
+    "options": [
+      {
+        "label": "5,000 BTU",
+        "price": 229,
+        "image": {
+          "src": "/assets/concepts/room-ac-96.webp",
+          "width": 982,
+          "height": 597,
+          "alt": "Room AC concept rendering · 5,000 BTU"
+        },
+        "page": 96
+      },
+      {
+        "label": "8,000 BTU",
+        "price": 299,
+        "image": {
+          "src": "/assets/concepts/room-ac-97.webp",
+          "width": 982,
+          "height": 597,
+          "alt": "Room AC concept rendering · 8,000"
+        },
+        "page": 97
+      },
+      {
+        "label": "10,000 BTU",
+        "price": 379,
+        "image": {
+          "src": "/assets/concepts/room-ac-98.webp",
+          "width": 982,
+          "height": 597,
+          "alt": "Room AC concept rendering · 10,000"
+        },
+        "page": 98
+      }
+    ],
+    "sharedIllustration": true
+  },
+  {
+    "id": "smart-bulb",
+    "name": "Smart Bulb",
+    "category": "Energy & Climate",
+    "summary": "Adjustable connected lighting",
+    "description": "Adjustable brightness and color, with saved lighting scenes for regular rooms and repeat studio shoots.",
+    "options": [
+      {
+        "label": "A19",
+        "price": 9,
+        "image": {
+          "src": "/assets/concepts/smart-bulb-99.webp",
+          "width": 972,
+          "height": 597,
+          "alt": "Smart Bulb concept rendering · A19"
+        },
+        "page": 99
+      },
+      {
+        "label": "BR30 flood bulb",
+        "price": 15,
+        "image": {
+          "src": "/assets/concepts/smart-bulb-100.webp",
+          "width": 972,
+          "height": 597,
+          "alt": "Smart Bulb concept rendering · BR30 flood bulb"
+        },
+        "page": 100
+      }
+    ],
+    "sharedIllustration": true
+  },
+  {
+    "id": "smart-nightlight",
+    "name": "Smart Nightlight",
+    "category": "Energy & Climate",
+    "summary": "Pathway lighting",
+    "description": "Soft pathway lighting. Can indicate an open gate or other configured event through a color change.",
+    "options": [
+      {
+        "label": "Single",
+        "price": 19,
+        "image": {
+          "src": "/assets/concepts/smart-nightlight-101.webp",
+          "width": 908,
+          "height": 597,
+          "alt": "Smart Nightlight concept rendering · Single"
+        },
+        "page": 101
+      },
+      {
+        "label": "Two-pack",
+        "price": 29,
+        "image": {
+          "src": "/assets/concepts/smart-nightlight-102.webp",
+          "width": 908,
+          "height": 597,
+          "alt": "Smart Nightlight concept rendering · Two-pack"
+        },
+        "page": 102
+      }
+    ],
+    "sharedIllustration": true
+  },
+  {
+    "id": "smart-plug",
+    "name": "Smart Plug",
+    "category": "Energy & Climate",
+    "summary": "Connected outlet control",
+    "description": "Scheduled on and off control for compatible loads. The outdoor option has two outlets.",
+    "options": [
+      {
+        "label": "Indoor",
+        "price": 12,
+        "image": {
+          "src": "/assets/concepts/smart-plug-103.webp",
+          "width": 972,
+          "height": 597,
+          "alt": "Smart Plug concept rendering · Indoor"
+        },
+        "page": 103
+      },
+      {
+        "label": "Outdoor dual",
+        "price": 25,
+        "image": {
+          "src": "/assets/concepts/smart-plug-104.webp",
+          "width": 972,
+          "height": 597,
+          "alt": "Smart Plug concept rendering · Outdoor dual"
+        },
+        "page": 104
+      }
+    ],
+    "sharedIllustration": true
+  },
+  {
+    "id": "smart-power-strip",
+    "name": "Smart Power Strip",
+    "category": "Energy & Climate",
+    "summary": "Multiple controlled outlets",
+    "description": "Separately controlled outlets and named routines for switching selected studio or home gear.",
+    "options": [
+      {
+        "label": "Four outlets",
+        "price": 39,
+        "image": {
+          "src": "/assets/concepts/smart-power-strip-105.webp",
+          "width": 908,
+          "height": 597,
+          "alt": "Smart Power Strip concept rendering · Four outlets"
+        },
+        "page": 105
+      },
+      {
+        "label": "Six outlets",
+        "price": 49,
+        "image": {
+          "src": "/assets/concepts/smart-power-strip-106.webp",
+          "width": 908,
+          "height": 597,
+          "alt": "Smart Power Strip concept rendering · Six outlets"
+        },
+        "page": 106
+      }
+    ],
+    "sharedIllustration": true
+  },
+  {
+    "id": "leak-sensor",
+    "name": "Leak Sensor",
+    "category": "Smart Home",
+    "summary": "Water detection",
+    "description": "Detects water where placed and shows the named location and current status on the Hub.",
+    "options": [
+      {
+        "label": "Single",
+        "price": 15,
+        "image": {
+          "src": "/assets/concepts/leak-sensor-107.webp",
+          "width": 972,
+          "height": 597,
+          "alt": "Leak Sensor concept rendering · Single"
+        },
+        "page": 107
+      },
+      {
+        "label": "Three-pack",
+        "price": 39,
+        "image": {
+          "src": "/assets/concepts/leak-sensor-108.webp",
+          "width": 972,
+          "height": 597,
+          "alt": "Leak Sensor concept rendering · Three-pack"
+        },
+        "page": 108
+      }
+    ],
+    "sharedIllustration": true
+  },
+  {
+    "id": "room-sensor",
+    "name": "Room Sensor",
+    "category": "Smart Home",
+    "summary": "Room temperature monitoring",
+    "description": "Reports temperature from the place people actually use, with a pack for multiple rooms.",
+    "options": [
+      {
+        "label": "Single",
+        "price": 19,
+        "image": {
+          "src": "/assets/concepts/room-sensor-109.webp",
+          "width": 972,
+          "height": 597,
+          "alt": "Room Sensor concept rendering · Single"
+        },
+        "page": 109
+      },
+      {
+        "label": "Three-pack",
+        "price": 49,
+        "image": {
+          "src": "/assets/concepts/room-sensor-110.webp",
+          "width": 972,
+          "height": 597,
+          "alt": "Room Sensor concept rendering · Three-pack"
+        },
+        "page": 110
+      }
+    ],
+    "related": [
+      "thermostat",
+      "home-hub"
+    ],
+    "sharedIllustration": true
+  },
+  {
+    "id": "smart-button",
+    "name": "Smart Button",
+    "category": "Smart Home",
+    "summary": "One-touch connected controls",
+    "description": "Assign one-touch actions to camera views, studio lighting or audio playback.",
+    "options": [
+      {
+        "label": "Single",
+        "price": 12,
+        "image": {
+          "src": "/assets/concepts/smart-button-111.webp",
+          "width": 908,
+          "height": 597,
+          "alt": "Smart Button concept rendering · Single"
+        },
+        "page": 111
+      },
+      {
+        "label": "Three-button pad",
+        "price": 25,
+        "image": {
+          "src": "/assets/concepts/smart-button-112.webp",
+          "width": 908,
+          "height": 597,
+          "alt": "Smart Button concept rendering · Three-button pad"
+        },
+        "page": 112
+      }
+    ],
+    "sharedIllustration": true
+  },
+  {
+    "id": "smart-ir-remote",
+    "name": "Smart IR Remote",
+    "category": "Smart Home",
+    "summary": "Compatible appliance controls",
+    "description": "Controls compatible infrared TVs, fans or room AC units using routines from the Hub.",
+    "options": [
+      {
+        "label": "Single room",
+        "price": 25,
+        "image": {
+          "src": "/assets/concepts/smart-ir-remote-113.webp",
+          "width": 908,
+          "height": 597,
+          "alt": "Smart IR Remote concept rendering · Single room"
+        },
+        "page": 113
+      },
+      {
+        "label": "Two-room kit",
+        "price": 45,
+        "image": {
+          "src": "/assets/concepts/smart-ir-remote-114.webp",
+          "width": 908,
+          "height": 597,
+          "alt": "Smart IR Remote concept rendering · Two-room kit"
+        },
+        "page": 114
+      }
+    ],
+    "sharedIllustration": true
+  },
+  {
+    "id": "key-bag-tracker",
+    "name": "Key & Bag Tracker",
+    "category": "Smart Home",
+    "summary": "Personal item tracking",
+    "description": "Ring a nearby key or bag tag from a compatible controller. Wallet version uses a slim card.",
+    "options": [
+      {
+        "label": "Key-ring",
+        "price": 19,
+        "image": {
+          "src": "/assets/concepts/key-bag-tracker-115.webp",
+          "width": 908,
+          "height": 597,
+          "alt": "Key & Bag Tracker concept rendering · Key-ring"
+        },
+        "page": 115
+      },
+      {
+        "label": "Wallet card",
+        "price": 25,
+        "image": {
+          "src": "/assets/concepts/key-bag-tracker-116.webp",
+          "width": 908,
+          "height": 597,
+          "alt": "Key & Bag Tracker concept rendering · Wallet card"
+        },
+        "page": 116
+      }
+    ],
+    "sharedIllustration": true
+  },
+  {
+    "id": "backup-power-station",
+    "name": "Backup Power Station",
+    "category": "Energy & Climate",
+    "summary": "Portable backup power",
+    "description": "Battery backup for selected low-power equipment. Screen shows loads and estimated runtime.",
+    "options": [
+      {
+        "label": "150 Wh",
+        "price": 149,
+        "image": {
+          "src": "/assets/concepts/backup-power-station-117.webp",
+          "width": 908,
+          "height": 597,
+          "alt": "Backup Power Station concept rendering · 150 Wh"
+        },
+        "page": 117
+      },
+      {
+        "label": "300 Wh",
+        "price": 249,
+        "image": {
+          "src": "/assets/concepts/backup-power-station-118.webp",
+          "width": 908,
+          "height": 597,
+          "alt": "Backup Power Station concept rendering · 300 Wh"
+        },
+        "page": 118
+      }
+    ],
+    "sharedIllustration": true
+  },
+  {
+    "id": "cosmic-drift-phone",
+    "name": "Cosmic Drift Phone",
+    "category": "Computing",
+    "summary": "Connected smartphone",
+    "description": "Everyday smartphone with calls, texts, camera, regular apps and the exclusive Cosmic Drift app.",
+    "options": [
+      {
+        "label": "6.1-inch",
+        "price": 249,
+        "image": {
+          "src": "/assets/concepts/cosmic-drift-phone-119.webp",
+          "width": 816,
+          "height": 597,
+          "alt": "Cosmic Drift Phone concept rendering · 6.1-inch"
+        },
+        "page": 119
+      },
+      {
+        "label": "6.7-inch",
+        "price": 329,
+        "image": {
+          "src": "/assets/concepts/cosmic-drift-phone-120.webp",
+          "width": 816,
+          "height": 597,
+          "alt": "Cosmic Drift Phone concept rendering · 6.7-inch"
+        },
+        "page": 120
+      }
+    ],
+    "sharedIllustration": true
+  },
+  {
+    "id": "cosmic-drift-tablet",
+    "name": "Cosmic Drift Tablet",
+    "category": "Computing",
+    "summary": "Creative and everyday tablet",
+    "description": "Everyday tablet with drawing, media and work functions. Use the exclusive app to open projects or view home devices.",
+    "options": [
+      {
+        "label": "8.7-inch",
+        "price": 179,
+        "image": {
+          "src": "/assets/concepts/cosmic-drift-tablet-121.webp",
+          "width": 816,
+          "height": 597,
+          "alt": "Cosmic Drift Tablet concept rendering · 8.7-inch"
+        },
+        "page": 121
+      },
+      {
+        "label": "11-inch",
+        "price": 229,
+        "image": {
+          "src": "/assets/concepts/cosmic-drift-tablet-122.webp",
+          "width": 816,
+          "height": 597,
+          "alt": "Cosmic Drift Tablet concept rendering · 11-inch"
+        },
+        "page": 122
+      },
+      {
+        "label": "13-inch",
+        "price": 329,
+        "image": {
+          "src": "/assets/concepts/cosmic-drift-tablet-123.webp",
+          "width": 816,
+          "height": 597,
+          "alt": "Cosmic Drift Tablet concept rendering · 13-inch"
+        },
+        "page": 123
+      }
+    ],
+    "sharedIllustration": true
+  },
+  {
+    "id": "cosmic-drift-laptop",
+    "name": "Cosmic Drift Laptop",
+    "category": "Computing",
+    "summary": "Portable computing",
+    "description": "Everyday laptop with the exclusive app and access to compatible eMemory projects.",
+    "options": [
+      {
+        "label": "13-inch",
+        "price": 349,
+        "image": {
+          "src": "/assets/concepts/cosmic-drift-laptop-124.webp",
+          "width": 816,
+          "height": 597,
+          "alt": "Cosmic Drift Laptop concept rendering · 13-inch"
+        },
+        "page": 124
+      },
+      {
+        "label": "15-inch",
+        "price": 449,
+        "image": {
+          "src": "/assets/concepts/cosmic-drift-laptop-125.webp",
+          "width": 816,
+          "height": 597,
+          "alt": "Cosmic Drift Laptop concept rendering · 15-inch"
+        },
+        "page": 125
+      }
+    ],
+    "sharedIllustration": true
+  },
+  {
+    "id": "cosmic-drift-desktop",
+    "name": "Cosmic Drift Desktop",
+    "category": "Computing",
+    "summary": "Desktop computing",
+    "description": "Mini or tower computer for everyday use and editing. Supports the exclusive app and local project storage.",
+    "options": [
+      {
+        "label": "Mini",
+        "price": 299,
+        "image": {
+          "src": "/assets/concepts/cosmic-drift-desktop-126.webp",
+          "width": 816,
+          "height": 597,
+          "alt": "Cosmic Drift Desktop concept rendering · Mini"
+        },
+        "page": 126
+      },
+      {
+        "label": "Tower",
+        "price": 499,
+        "image": {
+          "src": "/assets/concepts/cosmic-drift-desktop-127.webp",
+          "width": 816,
+          "height": 597,
+          "alt": "Cosmic Drift Desktop concept rendering · Tower"
+        },
+        "page": 127
+      }
+    ],
+    "sharedIllustration": true
+  },
+  {
+    "id": "cosmic-drift-watch",
+    "name": "Cosmic Drift Watch",
+    "category": "Wearables",
+    "summary": "Connected wearable",
+    "description": "Wearable for glanceable notifications and supported shortcuts. Offered in two case sizes.",
+    "options": [
+      {
+        "label": "40 mm",
+        "price": 79,
+        "image": {
+          "src": "/assets/concepts/cosmic-drift-watch-128.webp",
+          "width": 908,
+          "height": 597,
+          "alt": "Cosmic Drift Watch concept rendering · 40 mm"
+        },
+        "page": 128
+      },
+      {
+        "label": "45 mm",
+        "price": 99,
+        "image": {
+          "src": "/assets/concepts/cosmic-drift-watch-129.webp",
+          "width": 908,
+          "height": 597,
+          "alt": "Cosmic Drift Watch concept rendering · 45 mm"
+        },
+        "page": 129
+      }
+    ],
+    "sharedIllustration": true
+  },
+  {
+    "id": "cosmic-drift-tv",
+    "name": "Cosmic Drift TV",
+    "category": "Entertainment",
+    "summary": "Connected television",
+    "description": "TV with media playback plus supported doorbell and camera-grid display. Can preview an eCamera session.",
+    "options": [
+      {
+        "label": "32-inch",
+        "price": 159,
+        "image": {
+          "src": "/assets/concepts/cosmic-drift-tv-130.webp",
+          "width": 1161,
+          "height": 578,
+          "alt": "Cosmic Drift TV concept rendering · 32-inch"
+        },
+        "page": 130
+      },
+      {
+        "label": "43-inch",
+        "price": 229,
+        "image": {
+          "src": "/assets/concepts/cosmic-drift-tv-131.webp",
+          "width": 1161,
+          "height": 578,
+          "alt": "Cosmic Drift TV concept rendering · 43-inch"
+        },
+        "page": 131
+      },
+      {
+        "label": "55-inch",
+        "price": 329,
+        "image": {
+          "src": "/assets/concepts/cosmic-drift-tv-132.webp",
+          "width": 1161,
+          "height": 578,
+          "alt": "Cosmic Drift TV concept rendering · 55-inch"
+        },
+        "page": 132
+      },
+      {
+        "label": "65-inch",
+        "price": 449,
+        "image": {
+          "src": "/assets/concepts/cosmic-drift-tv-133.webp",
+          "width": 1161,
+          "height": 578,
+          "alt": "Cosmic Drift TV concept rendering · 65-inch"
+        },
+        "page": 133
+      }
+    ],
+    "related": [
+      "touch-remote",
+      "streaming-stick-box",
+      "cosmic-drift-play-home"
+    ],
+    "sharedIllustration": true
+  },
+  {
+    "id": "touchscreen-speaker",
+    "name": "Touchscreen Speaker",
+    "category": "Audio",
+    "summary": "Portable touchscreen audio",
+    "description": "Portable audio with a built-in touchscreen and volume dial. Display lyrics, select music, or cue a take.",
+    "options": [
+      {
+        "label": "3-inch screen",
+        "price": 69,
+        "image": {
+          "src": "/assets/concepts/touchscreen-speaker-134.webp",
+          "width": 908,
+          "height": 597,
+          "alt": "Touchscreen Speaker concept rendering · 3-inch screen"
+        },
+        "page": 134
+      },
+      {
+        "label": "5-inch screen",
+        "price": 109,
+        "image": {
+          "src": "/assets/concepts/touchscreen-speaker-135.webp",
+          "width": 908,
+          "height": 597,
+          "alt": "Touchscreen Speaker concept rendering · 5-inch screen"
+        },
+        "page": 135
+      }
+    ],
+    "sharedIllustration": true
+  },
+  {
+    "id": "earbuds",
+    "name": "Earbuds",
+    "category": "Audio",
+    "summary": "Wireless personal audio",
+    "description": "Compact wireless audio. The upgraded version adds noise cancellation as a design target.",
+    "options": [
+      {
+        "label": "Standard",
+        "price": 29,
+        "image": {
+          "src": "/assets/concepts/earbuds-136.webp",
+          "width": 908,
+          "height": 597,
+          "alt": "Earbuds concept rendering · Standard"
+        },
+        "page": 136
+      },
+      {
+        "label": "Noise-canceling",
+        "price": 59,
+        "image": {
+          "src": "/assets/concepts/earbuds-137.webp",
+          "width": 908,
+          "height": 597,
+          "alt": "Earbuds concept rendering · Noise-canceling"
+        },
+        "page": 137
+      }
+    ],
+    "sharedIllustration": true
+  },
+  {
+    "id": "streaming-stick-box",
+    "name": "Streaming Stick & Box",
+    "category": "Entertainment",
+    "summary": "Media streaming devices",
+    "description": "Small streaming device for a compatible TV. Larger 4K box adds room for expanded controls and ports.",
+    "options": [
+      {
+        "label": "HD stick",
+        "price": 29,
+        "image": {
+          "src": "/assets/concepts/streaming-stick-box-138.webp",
+          "width": 970,
+          "height": 597,
+          "alt": "Streaming Stick & Box concept rendering · HD stick"
+        },
+        "page": 138
+      },
+      {
+        "label": "4K box",
+        "price": 59,
+        "image": {
+          "src": "/assets/concepts/streaming-stick-box-139.webp",
+          "width": 970,
+          "height": 597,
+          "alt": "Streaming Stick & Box concept rendering · 4K box"
+        },
+        "page": 139
+      }
+    ],
+    "sharedIllustration": true
+  },
+  {
+    "id": "portable-projector",
+    "name": "Portable Projector",
+    "category": "Entertainment",
+    "summary": "Portable media projection",
+    "description": "Portable projection of supported media or eMemory content. Larger model targets brighter tabletop playback.",
+    "options": [
+      {
+        "label": "Pocket",
+        "price": 149,
+        "image": {
+          "src": "/assets/concepts/portable-projector-140.webp",
+          "width": 908,
+          "height": 597,
+          "alt": "Portable Projector concept rendering · Pocket"
+        },
+        "page": 140
+      },
+      {
+        "label": "Brighter tabletop",
+        "price": 249,
+        "image": {
+          "src": "/assets/concepts/portable-projector-141.webp",
+          "width": 908,
+          "height": 597,
+          "alt": "Portable Projector concept rendering · Brighter tabletop"
+        },
+        "page": 141
+      }
+    ],
+    "sharedIllustration": true
+  },
+  {
+    "id": "touch-remote",
+    "name": "Touch Remote",
+    "category": "Entertainment",
+    "summary": "Touchscreen remote control",
+    "description": "Physical volume and navigation buttons plus a touchscreen for TV, camera and lighting shortcuts.",
+    "options": [
+      {
+        "label": "Compact",
+        "price": 49,
+        "image": {
+          "src": "/assets/concepts/touch-remote-142.webp",
+          "width": 390,
+          "height": 597,
+          "alt": "Touch Remote concept rendering · Compact"
+        },
+        "page": 142
+      },
+      {
+        "label": "Larger high-contrast",
+        "price": 69,
+        "image": {
+          "src": "/assets/concepts/touch-remote-143.webp",
+          "width": 390,
+          "height": 597,
+          "alt": "Touch Remote concept rendering · Larger high-contrast"
+        },
+        "page": 143
+      }
+    ],
+    "sharedIllustration": true
+  },
+  {
+    "id": "cosmic-drift-play",
+    "name": "Cosmic Drift Play",
+    "category": "Gaming",
+    "summary": "Handheld gaming console",
+    "description": "Handheld touchscreen console with physical game controls and supported offline downloads.",
+    "options": [
+      {
+        "label": "7-inch handheld",
+        "price": 249,
+        "image": {
+          "src": "/assets/concepts/cosmic-drift-play-144.webp",
+          "width": 1161,
+          "height": 417,
+          "alt": "Cosmic Drift Play concept rendering · 7-inch handheld"
+        },
+        "page": 144
+      }
+    ],
+    "related": [
+      "cosmic-drift-play-tv-bundle",
+      "cosmic-drift-play-home"
+    ]
+  },
+  {
+    "id": "bluetooth-boombox",
+    "name": "Bluetooth Boombox",
+    "category": "Audio",
+    "summary": "Portable music system",
+    "description": "Larger portable speaker cabinet with handle and Bluetooth streaming.",
+    "options": [
+      {
+        "label": "Carry-handle model",
+        "price": 99,
+        "image": {
+          "src": "/assets/concepts/bluetooth-boombox-145.webp",
+          "width": 606,
+          "height": 597,
+          "alt": "Bluetooth Boombox concept rendering · Carry-handle model"
+        },
+        "page": 145
+      }
+    ]
+  },
+  {
+    "id": "bluetooth-party-speaker",
+    "name": "Bluetooth Party Speaker",
+    "category": "Audio",
+    "summary": "Party audio system",
+    "description": "Wheeled Bluetooth speaker with lighted woofers and controls designed for parties.",
+    "options": [
+      {
+        "label": "Wheeled model",
+        "price": 179,
+        "image": {
+          "src": "/assets/concepts/bluetooth-party-speaker-146.webp",
+          "width": 606,
+          "height": 597,
+          "alt": "Bluetooth Party Speaker concept rendering · Wheeled model"
+        },
+        "page": 146
+      }
+    ],
+    "related": [
+      "party-speaker-pair",
+      "bluetooth-event-speaker"
+    ]
+  },
+  {
+    "id": "bluetooth-event-speaker",
+    "name": "Bluetooth Event Speaker",
+    "category": "Audio",
+    "summary": "Event audio system",
+    "description": "Larger PA-style cabinet with microphone input, intended for events.",
+    "options": [
+      {
+        "label": "High-output PA model",
+        "price": 279,
+        "image": {
+          "src": "/assets/concepts/bluetooth-event-speaker-147.webp",
+          "width": 606,
+          "height": 597,
+          "alt": "Bluetooth Event Speaker concept rendering · High-output PA model"
+        },
+        "page": 147
+      }
+    ]
+  },
+  {
+    "id": "karaoke-mini",
+    "name": "Karaoke Mini",
+    "category": "Audio",
+    "summary": "Compact karaoke system",
+    "description": "Tabletop sing-along system with one mic. Pair a supported phone or tablet to display lyrics.",
+    "options": [
+      {
+        "label": "One-mic tabletop model",
+        "price": 89,
+        "image": {
+          "src": "/assets/concepts/karaoke-mini-148.webp",
+          "width": 606,
+          "height": 597,
+          "alt": "Karaoke Mini concept rendering · One-mic tabletop model"
+        },
+        "page": 148
+      }
+    ]
+  },
+  {
+    "id": "karaoke-touch",
+    "name": "Karaoke Touch",
+    "category": "Audio",
+    "summary": "Touchscreen karaoke system",
+    "description": "Ten-inch lyric touchscreen and two wireless microphones for family karaoke.",
+    "options": [
+      {
+        "label": "10-inch lyrics screen",
+        "price": 179,
+        "image": {
+          "src": "/assets/concepts/karaoke-touch-149.webp",
+          "width": 606,
+          "height": 597,
+          "alt": "Karaoke Touch concept rendering · 10-inch lyrics screen"
+        },
+        "page": 149
+      }
+    ],
+    "related": [
+      "karaoke-lights-bundle",
+      "smart-bulb"
+    ]
+  },
+  {
+    "id": "karaoke-party-tower",
+    "name": "Karaoke Party Tower",
+    "category": "Audio",
+    "summary": "Large karaoke system",
+    "description": "Wheeled karaoke cabinet, detachable 15-inch lyrics display and two wireless microphones.",
+    "options": [
+      {
+        "label": "15-inch lyrics screen",
+        "price": 299,
+        "image": {
+          "src": "/assets/concepts/karaoke-party-tower-150.webp",
+          "width": 606,
+          "height": 597,
+          "alt": "Karaoke Party Tower concept rendering · 15-inch lyrics screen"
+        },
+        "page": 150
+      }
+    ]
+  },
+  {
+    "id": "cosmic-drift-play-home",
+    "name": "Cosmic Drift Play Home",
+    "category": "Gaming",
+    "summary": "Living-room gaming console",
+    "description": "TV-connected 512 GB console with seven-inch touchscreen, controller, voice shortcuts and mic mute.",
+    "options": [
+      {
+        "label": "512 GB console",
+        "price": 299,
+        "image": {
+          "src": "/assets/concepts/cosmic-drift-play-home-151.webp",
+          "width": 1074,
+          "height": 597,
+          "alt": "Cosmic Drift Play Home concept rendering · 512 GB console"
+        },
+        "page": 151
+      }
+    ]
+  },
+  {
+    "id": "cosmic-drift-play-home-plus",
+    "name": "Cosmic Drift Play Home Plus",
+    "category": "Gaming",
+    "summary": "Expanded gaming console",
+    "description": "One-terabyte living-room console with the same touch and voice shortcuts and more room for downloads.",
+    "options": [
+      {
+        "label": "1 TB console",
+        "price": 349,
+        "image": {
+          "src": "/assets/concepts/cosmic-drift-play-home-plus-152.webp",
+          "width": 1074,
+          "height": 597,
+          "alt": "Cosmic Drift Play Home Plus concept rendering · 1 TB console"
+        },
+        "page": 152
+      }
+    ],
+    "related": [
+      "play-home-family-bundle",
+      "cosmic-drift-play-home"
+    ]
+  },
+  {
+    "id": "cosmic-goddess",
+    "name": "Cosmic Goddess",
+    "category": "Robotics",
+    "summary": "Household assistance robot concept",
+    "description": "A roughly five-foot stationary home assistance robot with proposed voice replies, app routines and a companion sensor and button kit. Planned routines include answering from behind a closed door, pet care prompts, homework guidance and selected household chores. Appearance, voice, name, outfit and greeting are customizable design goals.",
+    "note": "Future mobile model survey range $8,000–$15,000. A built-in appliance is a later research concept.",
+    "options": [
+      {
+        "label": "Full-size stationary model",
+        "price": 1299
+      },
+      {
+        "label": "Future mobile model",
+        "price": null
+      }
+    ],
+    "image": {
+      "src": "/assets/concepts/cosmic-goddess-27.webp",
+      "width": 452,
+      "height": 678,
+      "alt": "Cosmic Goddess exterior concept illustration"
+    }
+  },
+  {
+    "id": "cosmic-osprey",
+    "name": "Cosmic Osprey",
+    "category": "Mobility",
+    "summary": "Personal mobility concept",
+    "description": "A fat-tire pedal e-bike concept with electric drive, a touchscreen and planned voice SOS controls. The road-only prototype comes first. Water movement and lift are exploratory research concepts.",
+    "note": "Road-mode target footprint is 72 inches long by 28 inches wide at the handlebars, with a 30–34 inch saddle height.",
+    "options": [
+      {
+        "label": "Road-mode study",
+        "price": null
+      },
+      {
+        "label": "Water-mode research",
+        "price": null
+      },
+      {
+        "label": "Lift research",
+        "price": null
+      }
+    ],
+    "image": {
+      "src": "/assets/concepts/cosmic-osprey-45.webp",
+      "width": 718,
+      "height": 560,
+      "alt": "Cosmic Osprey exterior concept illustration"
+    }
+  },
+  {
+    "id": "cosmic-python",
+    "name": "Cosmic Python",
+    "category": "Mobility",
+    "summary": "Snake-inspired motorcycle concept",
+    "description": "Snake-inspired mobility concept with proposed electric and solar-assisted designs and a gasoline motorcycle variant. An egg-shaped sidecar and coordinated protective gear are accessory concepts.",
+    "note": "",
+    "options": [
+      {
+        "label": "Electric and solar-assisted concept",
+        "price": null
+      },
+      {
+        "label": "Gas motorcycle concept",
+        "price": null
+      },
+      {
+        "label": "Optional egg-shaped sidecar",
+        "price": null
+      }
+    ]
+  },
+  {
+    "id": "thunder-eagle-desert-edition",
+    "name": "Cosmic Drift Thunder Eagle Desert Edition",
+    "category": "Mobility",
+    "summary": "Desert vehicle concept",
+    "description": "An eagle-styled vehicle concept for desert use with proposed gasoline and solar-assist features and touchscreen cooler and storage controls.",
+    "note": "Earlier pricing aspiration $13,000–$50,000. Feasibility remains under study.",
+    "options": [
+      {
+        "label": "Desert Edition",
+        "price": null
+      }
+    ]
+  },
+  {
+    "id": "atomic-wheelbarrow",
+    "name": "Atomic Wheelbarrow",
+    "category": "Household",
+    "summary": "Assisted utility wheelbarrow concept",
+    "description": "Utility wheelbarrow concept with a taller tub, hand brake and assisted tipping. Development includes checking stability, safe loading and pinch-point protection.",
+    "note": "",
+    "options": [
+      {
+        "label": "Assisted tipping concept",
+        "price": null
+      }
+    ]
+  },
+  {
+    "id": "collapsible-shower-capsule",
+    "name": "Collapsible Shower Capsule",
+    "category": "Household",
+    "summary": "Collapsible shower concept",
+    "description": "Flexible shower enclosure concept with push-button collapse and segmented supports. Development includes waterproofing, drainage and safe exit validation.",
+    "note": "",
+    "options": [
+      {
+        "label": "Collapsible enclosure",
+        "price": null
+      }
+    ]
+  },
+  {
+    "id": "power-gloves-virtual-glasses",
+    "name": "Power Gloves & Virtual Glasses",
+    "category": "Wearables",
+    "summary": "Augmented reality interface concept",
+    "description": "A wearable augmented-reality display concept with gesture and typing gloves. Development includes ergonomics, input accuracy and privacy.",
+    "note": "",
+    "options": [
+      {
+        "label": "Gloves and glasses",
+        "price": null
+      }
+    ]
+  },
+  {
+    "id": "danger-detector-robot",
+    "name": "Danger Detector Robot",
+    "category": "Robotics",
+    "summary": "Household hazard monitoring concept",
+    "description": "Mobile home hazard-sensing concept intended to flag potential smoke, carbon monoxide or gas hazards as a supplement to certified alarms.",
+    "note": "Sensing performance and safety remain under study.",
+    "options": [
+      {
+        "label": "Mobile sensing concept",
+        "price": null
+      }
+    ]
+  },
+  {
+    "id": "play-home-family-bundle",
+    "name": "Play Home Family Bundle",
+    "category": "Bundles",
+    "summary": "Family gaming collection",
+    "description": "1 TB console, two controllers, and an original starter game.",
+    "options": [
+      {
+        "label": "Bundle",
+        "price": 399,
+        "image": {
+          "src": "/assets/concepts/play-home-family-bundle-153.webp",
+          "width": 1074,
+          "height": 597,
+          "alt": "Play Home Family Bundle concept rendering"
+        },
+        "page": 153
+      }
+    ],
+    "includes": [
+      [
+        "cosmic-drift-play-home-plus",
+        0,
+        1
+      ],
+      [
+        "Two controllers and an original starter game",
+        null,
+        1
+      ]
+    ]
+  },
+  {
+    "id": "karaoke-lights-bundle",
+    "name": "Karaoke & Lights Bundle",
+    "category": "Bundles",
+    "summary": "Karaoke and lighting collection",
+    "description": "Karaoke Touch and two A19 Smart Bulbs.",
+    "options": [
+      {
+        "label": "Bundle",
+        "price": 189,
+        "image": {
+          "src": "/assets/concepts/karaoke-lights-bundle-154.webp",
+          "width": 1161,
+          "height": 377,
+          "alt": "Karaoke & Lights Bundle concept rendering"
+        },
+        "page": 154
+      }
+    ],
+    "includes": [
+      [
+        "karaoke-touch",
+        0,
+        1
+      ],
+      [
+        "smart-bulb",
+        0,
+        2
+      ]
+    ]
+  },
+  {
+    "id": "party-speaker-pair",
+    "name": "Party Speaker Pair",
+    "category": "Bundles",
+    "summary": "Paired audio collection",
+    "description": "Two Bluetooth Party Speakers with paired playback as a design target.",
+    "options": [
+      {
+        "label": "Bundle",
+        "price": 329,
+        "image": {
+          "src": "/assets/concepts/party-speaker-pair-155.webp",
+          "width": 1161,
+          "height": 566,
+          "alt": "Party Speaker Pair concept rendering"
+        },
+        "page": 155
+      }
+    ],
+    "includes": [
+      [
+        "bluetooth-party-speaker",
+        0,
+        2
+      ]
+    ]
+  },
+  {
+    "id": "first-smart-room",
+    "name": "First Smart Room",
+    "category": "Bundles",
+    "summary": "Smart room starter collection",
+    "description": "Smart Button, A19 Smart Bulb, and indoor Smart Plug.",
+    "options": [
+      {
+        "label": "Bundle",
+        "price": 29,
+        "image": {
+          "src": "/assets/concepts/first-smart-room-156.webp",
+          "width": 1161,
+          "height": 251,
+          "alt": "First Smart Room concept rendering"
+        },
+        "page": 156
+      }
+    ],
+    "includes": [
+      [
+        "smart-button",
+        0,
+        1
+      ],
+      [
+        "smart-bulb",
+        0,
+        1
+      ],
+      [
+        "smart-plug",
+        0,
+        1
+      ]
+    ]
+  },
+  {
+    "id": "front-door-starter",
+    "name": "Front Door Starter",
+    "category": "Bundles",
+    "summary": "Doorbell and chime collection",
+    "description": "Wired Doorbell Camera and one Doorbell Chime.",
+    "options": [
+      {
+        "label": "Bundle",
+        "price": 59,
+        "image": {
+          "src": "/assets/concepts/front-door-starter-157.webp",
+          "width": 1161,
+          "height": 383,
+          "alt": "Front Door Starter concept rendering"
+        },
+        "page": 157
+      }
+    ],
+    "includes": [
+      [
+        "doorbell-camera",
+        0,
+        1
+      ],
+      [
+        "doorbell-chime",
+        0,
+        1
+      ]
+    ]
+  },
+  {
+    "id": "home-hub-doorbell",
+    "name": "Home Hub + Doorbell",
+    "category": "Bundles",
+    "summary": "Connected entrance collection",
+    "description": "8-inch touchscreen Hub and wired Doorbell Camera.",
+    "options": [
+      {
+        "label": "Bundle",
+        "price": 169,
+        "image": {
+          "src": "/assets/concepts/home-hub-doorbell-158.webp",
+          "width": 1161,
+          "height": 383,
+          "alt": "Home Hub + Doorbell concept rendering"
+        },
+        "page": 158
+      }
+    ],
+    "includes": [
+      [
+        "home-hub-mini",
+        0,
+        1
+      ],
+      [
+        "doorbell-camera",
+        0,
+        1
+      ]
+    ]
+  },
+  {
+    "id": "solo-creator-kit",
+    "name": "Solo Creator Kit",
+    "category": "Bundles",
+    "summary": "Creator equipment collection",
+    "description": "2-inch eCamera Pocket, 256 GB eMemory, and Smart Button.",
+    "options": [
+      {
+        "label": "Bundle",
+        "price": 229,
+        "image": {
+          "src": "/assets/concepts/solo-creator-kit-159.webp",
+          "width": 1161,
+          "height": 251,
+          "alt": "Solo Creator Kit concept rendering"
+        },
+        "page": 159
+      }
+    ],
+    "includes": [
+      [
+        "ecamera-pocket",
+        0,
+        1
+      ],
+      [
+        "ememory",
+        0,
+        1
+      ],
+      [
+        "smart-button",
+        0,
+        1
+      ]
+    ]
+  },
+  {
+    "id": "cosmic-drift-play-tv-bundle",
+    "name": "Cosmic Drift Play TV Bundle",
+    "category": "Bundles",
+    "summary": "Handheld gaming and TV collection",
+    "description": "7-inch touchscreen handheld and TV dock.",
+    "options": [
+      {
+        "label": "Bundle",
+        "price": 299,
+        "image": {
+          "src": "/assets/concepts/cosmic-drift-play-tv-bundle-160.webp",
+          "width": 1161,
+          "height": 219,
+          "alt": "Cosmic Drift Play TV Bundle concept rendering"
+        },
+        "page": 160
+      }
+    ],
+    "includes": [
+      [
+        "cosmic-drift-play",
+        0,
+        1
+      ],
+      [
+        "TV dock",
+        null,
+        1
+      ]
+    ]
+  },
+  {
+    "id": "ememory-cloud",
+    "name": "eMemory Cloud",
+    "category": "Services",
+    "summary": "Proposed cloud backup service",
+    "description": "100 GB of project and photo backup.",
+    "monthly": 3.99
+  },
+  {
+    "id": "home-plus",
+    "name": "Home Plus",
+    "category": "Services",
+    "summary": "Proposed connected home service",
+    "description": "Off-site event history and household access, subject to planned device and clip limits.",
+    "monthly": 8.99
+  },
+  {
+    "id": "studio-plus",
+    "name": "Studio Plus",
+    "category": "Services",
+    "summary": "Proposed creative tools service",
+    "description": "250 GB of pooled storage, premium creative tools and a defined AI allowance. The allowance has yet to be set.",
+    "monthly": 12.99
+  },
+  {
+    "id": "home-and-studio",
+    "name": "Home and Studio",
+    "category": "Services",
+    "summary": "Proposed combined service",
+    "description": "Combines the planned Home Plus and Studio Plus benefits in one subscription.",
+    "monthly": 19.99
+  },
+  {
+    "id": "business",
+    "name": "Business",
+    "category": "Services",
+    "summary": "Proposed business collaboration service",
+    "description": "Planned shared files, email and collaboration tools billed per user.",
+    "monthly": null
+  }
+]
