@@ -1,0 +1,129 @@
+{
+  "/apps/": {
+    "title": "Applications",
+    "intro": "Run the existing Cosmic Drift software prototypes in your browser. The physical products in the catalog are in development.",
+    "sections": [
+      ["eCamera Pro prototype", ["Explore the camera and creative software prototype. Camera access, where supported, depends on your browser permissions."], ["Launch eCamera Pro", "/ecamera/"]],
+      ["Smart Hub Pro prototype", ["Explore the connected home software prototype."], ["Launch Smart Hub Pro", "/smart-hub/"]],
+      ["Cosmic Drift app ecosystem", ["A separate full Cosmic Drift app is envisioned for eligible Cosmic Drift devices, with supported touch and voice controls, project access and paired-device actions."], ["Explore the ecosystem", "/ecosystem/"]]
+    ]
+  },
+  "/about/": {
+    "title": "About Cosmic Drift",
+    "intro": "Cosmic Drift is a technology venture in Yuma, Arizona, founded by Susan Gonzalez and Daniel Gonzalez. Each founder owns 50%.",
+    "sections": [
+      ["Our mission", ["Develop and test accessible inventions across creative tools, connected homes, computing, entertainment, robotics, mobility and everyday living."]],
+      ["Our founders", ["Susan Gonzalez and Daniel Gonzalez share ownership and guide the portfolio’s development together."]],
+      ["Development roadmap", ["Document product requirements and gather customer feedback across the portfolio. Evaluate feasibility, safety, applicable compliance and partner costs before production decisions.", "Software prototypes are available to try. Physical products progress through requirements, mockups and prototype validation as resources allow."], ["Explore the prototypes", "/apps/"]],
+      ["Work with us", ["Cosmic Drift welcomes inquiries from engineering, manufacturing, suppliers, retailers and potential funding partners."], ["View partnership opportunities", "/partners/"]]
+    ]
+  },
+  "/partners/": {
+    "title": "Partnership opportunities",
+    "intro": "Contact Cosmic Drift in Yuma, Arizona, about developing or supporting our concept portfolio.",
+    "sections": [
+      ["Engineering", ["Help evaluate feasibility, prototype requirements, accessibility and product safety."], ["Engineering inquiry", "mailto:Engineering partnership"]],
+      ["Manufacturing", ["Discuss prototyping, manufacturing capabilities, expected lead times and production requirements."], ["Manufacturing inquiry", "mailto:Manufacturing partnership"]],
+      ["Suppliers", ["Discuss components, assemblies, materials or fulfillment capabilities relevant to the catalog."], ["Supplier inquiry", "mailto:Cosmic Drift supplier inquiry"]],
+      ["Retail and distribution", ["Discuss customer research, distribution channels or future retail opportunities."], ["Retail inquiry", "mailto:Cosmic Drift retail partnership"]],
+      ["Investors and funding", ["Cosmic Drift welcomes conversations about early-stage investment, grants, incubators and development programs."], ["Funding inquiry", "mailto:Cosmic Drift investor and funding inquiry"]],
+      ["Business contact", ["Use the business inbox for licensing or general partnership introductions."], ["Contact Cosmic Drift", "/contact/"]]
+    ]
+  },
+  "/contact/": {
+    "title": "Contact Cosmic Drift",
+    "intro": "Cosmic Drift is based in Yuma, Arizona, United States.",
+    "sections": [
+      ["Business and product inquiries", ["cosmicdriftyuma@gmail.com"], ["Email Cosmic Drift", "mailto:Cosmic Drift inquiry"]],
+      ["Prototype and website support", ["Tell us which page or prototype you were using and describe what you observed."], ["Get support", "/support/"]]
+    ]
+  },
+  "/support/": {
+    "title": "Customer support and FAQ",
+    "sections": [
+      ["Can I buy products now?", ["Physical products and bundles are in development. Target prices are planning figures and the demo cart only estimates subtotals."], ["Browse the catalog", "/catalog/"]],
+      ["How do I register interest?", ["Open a product page and choose Register interest to start an email. Send the message from your email app when ready."]],
+      ["Can I try the software?", ["Open Applications to try the existing eCamera Pro and Smart Hub Pro prototypes. Functionality can vary by browser and device."], ["Open applications", "/apps/"]],
+      ["Are subscriptions and financing available?", ["Subscriptions, device installments and hardship assistance are proposed programs. The affordability center explains how they could work."], ["Payment and affordability", "/payment-options/"]],
+      ["How do I report an accessibility issue?", ["Email the page link, your browser or assistive technology, and the step that caused difficulty."], ["Email support", "mailto:Cosmic Drift support and accessibility"]]
+    ]
+  },
+  "/privacy/": {
+    "title": "Privacy policy",
+    "sections": [
+      ["Catalog preferences", ["The website stores your theme preference, favorites, comparison selections and demo cart on your device. You can clear these in your browser site settings."]],
+      ["Email inquiries", ["When you send us email, we receive your address and the information you choose to share. We use that information to respond to your inquiry. Keep financial and other sensitive information out of product-interest and support emails."], ["Privacy contact", "mailto:Cosmic Drift privacy inquiry"]],
+      ["Hosting and prototypes", ["GitHub Pages hosts the public site and may process technical request information. Browser permissions for camera or microphone access are managed on your device."]],
+      ["Payment demonstrations", ["The demo cart and affordability tools run locally. The tools request no card numbers, bank credentials, Social Security numbers or credit applications."]]
+    ]
+  },
+  "/terms/": {
+    "title": "Website terms",
+    "sections": [
+      ["Concept catalog", ["Illustrations and planned features describe development concepts. Proposed U.S. retail targets may change after supplier, manufacturing and availability review."]],
+      ["Demonstrations", ["The demo cart estimates item subtotals. The financing calculator illustrates simple division of a price over a chosen term. The website provides no payment, lending or preorder service."]],
+      ["Prototype access", ["Prototype behavior may change during development. Check the applicable requirements before relying on an experimental feature for any critical task."]],
+      ["Questions", ["Contact Cosmic Drift about these terms or website content."], ["Contact us", "/contact/"]]
+    ]
+  },
+  "/payment-options/": {
+    "title": "Payment and affordability",
+    "intro": "Explore proposed assistance and financing programs. The tools on this page use illustrative amounts and accept no payments or applications.",
+    "sections": [
+      ["$1 subscription hardship assistance", ["Eligible customers experiencing hardship could request an approved $1 payment for an eligible subscription month. Cosmic Drift would waive the balance and keep covered service active during the approved arrangement.", "Proposed alternatives include an adjusted due date or a temporary reduced payment."], ["Compare subscriptions", "/subscriptions/"]],
+      ["$0 upfront device installments", ["Installments could be offered on eligible devices through a participating financing provider, subject to eligibility and approval. Rates, fees and repayment terms remain open."]],
+      ["Credit-building opportunities", ["Eligible on-time payments may help build credit if a participating lender reports them. Score changes vary, and the program has no confirmed credit-reporting partner. Subscription hardship arrangements and lender obligations would be handled separately."]]
+    ],
+    "widget": "affordability"
+  },
+  "/payment-options/dashboard/": {
+    "title": "Demo billing dashboard",
+    "intro": "Sample billing information for an example account. This dashboard is a demonstration.",
+    "widget": "dashboard"
+  },
+  "/ecosystem/": {
+    "title": "Creator and entertainment ecosystem",
+    "intro": "Explore proposed Cosmic Drift tools for audio, photography, gaming and sharing creative work.",
+    "sections": [
+      ["Cosmic Drift Radio", ["A proposed audio destination alongside music playback, lyrics and Studio tools for extracting audio from your own creative work."], ["Explore Radio and audio", "/ecosystem/radio/"]],
+      ["Creator profiles and pages", ["The roadmap includes creator pages, paid digital downloads, footage licensing and commissioned promotional work."], ["Explore creator tools", "/ecosystem/creators/"]],
+      ["Game store and library", ["A planned store and library for compatible downloads and supported developer releases."], ["Explore gaming", "/ecosystem/gaming/"]],
+      ["eMemory projects and the Cosmic Drift app", ["The planned eMemory workflow keeps original media, audio, editable settings and finished exports together, with a compatible device resuming work. Eligible Cosmic Drift devices are intended to support the exclusive Cosmic Drift app."], ["Explore eMemory", "/products/ememory/"]]
+    ]
+  },
+  "/ecosystem/radio/": {
+    "title": "Cosmic Drift Radio and audio",
+    "intro": "Cosmic Drift Radio is a proposed service. The roadmap also includes music playback and audio tools for creators.",
+    "sections": [
+      ["Audio tools", ["Planned Studio tools include extracting audio for editable projects and producing promotional content."], ["See eCamera Pro", "/products/ecamera-pro/"]],
+      ["Music and lyrics", ["Touchscreen audio and karaoke concepts are designed around music selection, lyrics and playback controls. Public distribution would depend on the rights and permissions needed for the content."], ["See Karaoke Touch", "/products/karaoke-touch/"]]
+    ]
+  },
+  "/ecosystem/creators/": {
+    "title": "Creator profiles and marketplace",
+    "intro": "Proposed creator pages could bring photography, footage and digital projects together in one place.",
+    "sections": [
+      ["Creator pages and downloads", ["Creators could present their work through a dedicated page and offer eligible digital content as paid downloads."]],
+      ["Photography and footage licensing", ["The marketplace concept includes permission-based footage licensing and commercial creative assets. Pricing, rights terms and access rules remain to be developed."]],
+      ["Commissioned promotional work", ["The roadmap includes paid promotional work commissions. Transactions and payouts remain future development work."], ["Explore Studio Plus", "/products/studio-plus/"]]
+    ]
+  },
+  "/ecosystem/gaming/": {
+    "title": "Game store and library",
+    "intro": "The proposed store would organize compatible downloads and supported releases for the Cosmic Drift Play lineup.",
+    "sections": [
+      ["Player library", ["The product concepts include offline play for supported downloaded titles. Game support and library behavior depend on the platform and publisher permissions."], ["See Cosmic Drift Play", "/products/cosmic-drift-play/"]],
+      ["Developer publishing", ["Supported direct releases from developers are part of the roadmap. Distribution permissions, store policies, commercial terms and payment systems remain to be developed."], ["Developer inquiry", "mailto:Cosmic Drift developer publishing inquiry"]]
+    ]
+  },
+  "/compare/": {
+    "title": "Product comparison",
+    "intro": "Compare up to three concepts or services side by side.",
+    "widget": "compare"
+  },
+  "/cart/": {
+    "title": "Demonstration cart",
+    "intro": "Preview proposed configuration prices and subtotals. This cart is a planning tool and cannot place orders.",
+    "widget": "cart"
+  }
+}
