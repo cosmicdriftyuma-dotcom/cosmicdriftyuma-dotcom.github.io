@@ -14,3 +14,5 @@ a{color:#c8b4ff;text-decoration:none}
 small{color:#c4b5fd}
 input,select{padding:14px;background:#171a30;color:white;border:1px solid #6555a0;border-radius:10px;width:100%;margin-bottom:12px;font-size:16px}
 footer{text-align:center;padding:40px;color:#aaa}
+
+header{background:radial-gradient(ellipse at 20% 0%,#50308a 0%,transparent 55%),radial-gradient(ellipse at 90% 20%,#173d80 0%,transparent 50%),#090b19;padding:80px 20px}header h1{letter-spacing:.06em}nav{border-bottom:1px solid #393455}nav a:hover,a:hover{text-decoration:underline}.card{background:linear-gradient(145deg,#20203b,#111426);box-shadow:0 8px 24px #0003}.button:hover{filter:brightness(1.2)}a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #c8b4ff;outline-offset:3px}.product h2{font-size:1.25rem}.grid{margin-top:24px}.card p{min-height:2.5em}@media(max-width:600px){header{padding:42px 16px}nav{padding:10px}nav a{margin:5px}main{padding:16px}}
