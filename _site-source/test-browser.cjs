@@ -63,7 +63,7 @@ const live = process.env.LIVE_SITE_ORIGIN;
     console.log('Routes checked:',routes.length,'Internal link targets:',links.size,'Decoded illustrations:',assets.size);
 
     await go('/catalog/');
-    assert.equal(await page.locator('.catalog-grid article:visible').count(),76);
+    assert.equal(await page.locator('.catalog-grid article:visible').count(),77);
     await page.locator('#catalog-search').fill('4 inch flip out');
     assert.equal(await page.locator('.catalog-grid article:visible').count(),1);
     await page.locator('#catalog-category').selectOption('Gaming');

@@ -160,7 +160,7 @@ panel('Build with us','<p>Connect with Cosmic Drift about engineering, manufactu
 def catalog():
     categories = sorted({item['category'] for item in CATALOG})
     options = ''.join(f'<option>{h(name)}</option>' for name in categories)
-    body = heading('Product catalog', 'Browse 63 concepts, eight bundles and five proposed subscription services.')
+    body = heading('Product catalog', 'Browse 64 concepts, eight bundles and five proposed subscription services.')
     body += f'''<div class="catalog-controls" id="catalog-controls">
 <label>Search the catalog<input id="catalog-search" type="search" placeholder="Search products or configurations"></label>
 <label>Category<select id="catalog-category"><option value="">All categories</option>{options}</select></label>

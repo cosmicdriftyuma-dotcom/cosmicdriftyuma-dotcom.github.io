@@ -2233,5 +2233,31 @@
     "summary": "Proposed business collaboration service",
     "description": "Planned shared files, email and collaboration tools billed per user.",
     "monthly": null
+  },
+  {
+    "id": "dataless-x1-hybrid",
+    "name": "Cosmic Drift DataLess X1 Hybrid",
+    "category": "Computing",
+    "summary": "Solar and hand-crank emergency computer · Daniel Gonzalez",
+    "description": "Maker and inventor: Daniel Gonzalez. A rugged portable emergency computer concept designed to operate independently of wall power and provide essential offline tools without a mobile data plan or internet connection. Planned features include a mechanical hand-crank generator, three fold-out solar panels, rechargeable onboard energy storage, a touchscreen, flashlight, radio and antenna, and downloadable offline maps. Calls or two-way communications would require compatible radio, cellular or satellite infrastructure; off-grid calling is not yet proven. Intended for power outages, camping and emergency preparedness.",
+    "options": [
+      {
+        "label": "Solar + hand-crank hybrid",
+        "price": null,
+        "image": {
+          "src": "/assets/concepts/dataless-x1-hybrid.webp",
+          "width": 1536,
+          "height": 1024,
+          "alt": "Cosmic Drift DataLess X1 Hybrid front and rear concept views showing touchscreen, mechanical crank, flashlight and three solar panels; maker and inventor Daniel Gonzalez."
+        }
+      }
+    ],
+    "note": "Concept only; not yet manufactured or tested. Power output, battery runtime, communications capability and pricing remain to be validated.",
+    "illustrationCaption": "Original concept illustration · Maker & inventor: Daniel Gonzalez",
+    "related": [
+      "cosmic-drift-phone",
+      "cosmic-drift-tablet",
+      "backup-power-station"
+    ]
   }
 ]
